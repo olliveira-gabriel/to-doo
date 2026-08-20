@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+
+@theme {
+    --color-*: initial;
+    --color-white: #ffffff;
+    --color-grey-100: #F7F3F6;
+    --color-grey-200: #F4E6F0;
+    --color-grey-300: #7A6E76;
+    --color-grey-400: #332E32;
+    --color-green-light: #CDDFCC; 
+    --color-green-base: #52A350; 
+    --color-green-dark: #2F5C2D; 
+    --color-pink-light: #E9CCE1;
+    --color-pink-base: #C257A4;
+    --color-pink-dark: #884074;
+
+    --font-sans: "Cairo", sans-serif;
+
+    --shadow-sm: 0px 4px 8px rgba(54, 23, 45, 0.05);
+
+}
